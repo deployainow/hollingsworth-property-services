@@ -1,0 +1,8 @@
+{
+  "name": "hollingsworth-property-services",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "serve": "npx serve . -l 4173"
+  }
+}
